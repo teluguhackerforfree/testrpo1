@@ -12,7 +12,7 @@ This web application displays lists of board games and their reviews. While anyo
 - Amazon Web Services(AWS) EC2
 - Thymeleaf
 - Thymeleaf Fragments
-- HTML5
+- hTML5
 - CSS
 - JavaScript
 - Spring MVC
